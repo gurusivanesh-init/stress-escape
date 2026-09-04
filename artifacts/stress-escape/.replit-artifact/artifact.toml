@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Stress Escape"
+description = "An adaptive student wellness and productivity companion that helps students study smarter, manage academic pressure, take meaningful breaks, and build sustainable progress through context-aware recommendations."
+version = "1.0.0"
+id = "artifacts/stress-escape"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22436
+
+[services.development]
+run = "pnpm --filter @workspace/stress-escape run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/stress-escape", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/stress-escape/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22436"
+BASE_PATH = "/"
