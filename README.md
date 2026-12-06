@@ -1,38 +1,26 @@
-# Stress Escape — Functional Integration Build
+# Stress Escape
 
-This version keeps the existing Stress Escape visual direction but replaces the demo provider with authenticated, database-backed state.
+Stress Escape is a calm, adaptive student wellbeing and study companion that turns academic pressure into one clear next step through emotional check-ins, focused study blocks, mindful breaks, interactive mini-games, peer study pods, and Sprouty (EmoAI).
 
-## What is implemented
+## Structure
 
-- Clerk authentication; login/register is the first screen for unauthenticated users.
-- Dynamic preferred name; no hardcoded student identity.
-- PostgreSQL-backed tasks, exams/topics, check-ins, study sessions, breaks, music, wellness, scenarios, progress and achievements.
-- Adaptive recommendation based on deadline, remaining topics, mood, available time and preferences.
-- Real HTML5 audio playback plus user-added favourite songs.
-- EmoAI conversation endpoint with conversation context, approved-memory separation and a privacy-first fallback.
-- Persistent AI memory is separate from session conversation history.
-- Profile, AI personalization and memory controls are connected to the API.
+- `apps/web` (`@workspace/web`) — React 19, Vite 7, Tailwind CSS v4, Wouter, and Clerk UI
+- `apps/api` (`@workspace/api`) — Express 5 API mounted under `/api`
+- `packages/db` (`@workspace/db`) — PostgreSQL pool and Drizzle ORM schema
+- `docs/` — Project setup guide (`docs/SETUP.md`) and project abstract (`docs/Stress_Escape_Abstract.html`)
 
-## Required environment
+## Quick Start
 
-Frontend:
+```powershell
+pnpm install
+pnpm run db:push
+```
 
-`VITE_CLERK_PUBLISHABLE_KEY`
+Run backend & frontend in separate terminals:
 
-Backend:
+```powershell
+pnpm run dev:api
+pnpm run dev:web
+```
 
-`CLERK_SECRET_KEY`
-`DATABASE_URL`
-`OPENAI_API_KEY` (optional; EmoAI uses a contextual fallback when it is not configured)
-
-Do not commit any secret values.
-
-## Run
-
-Install workspace dependencies with pnpm, then run the frontend and API server using the existing workspace scripts.
-
-Before first use, push the Drizzle schema to the configured PostgreSQL database:
-
-`pnpm --filter @workspace/db push`
-
-The Replit environment supplies its own workflow/ports; local Vite also falls back to port 5173 when `PORT`/`BASE_PATH` are not set.
+See [docs/SETUP.md](./docs/SETUP.md) for full environment configuration and Windows notes.

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stress Escape – Project Abstract</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @page { size: A4; margin: 14mm 16mm 14mm 16mm; }
+  body {
+    font-family: 'Open Sans', 'Segoe UI', Arial, sans-serif;
+    font-size: 9pt;
+    line-height: 1.42;
+    color: #1a1a1a;
+    background: #fff;
+    padding: 14mm 16mm;
+    max-width: 210mm;
+    margin: 0 auto;
+  }
+  @media print { body { padding: 0; } }
+
+  .header {
+    text-align: center;
+    border-bottom: 2px solid #0d7c5f;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+  }
+  .header h1 {
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: 13pt;
+    font-weight: 900;
+    color: #0d7c5f;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+  }
+  .header .subtitle {
+    font-size: 8.5pt;
+    color: #444;
+    font-style: italic;
+  }
+
+  .meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+    font-size: 8.5pt;
+  }
+  .meta-table td { padding: 1.5px 6px; vertical-align: top; }
+  .meta-table .label { font-weight: 700; color: #0d7c5f; width: 120px; white-space: nowrap; }
+
+  .section-title {
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #0d7c5f;
+    margin-top: 7px;
+    margin-bottom: 3px;
+    border-bottom: 1px solid #c8e6dc;
+    padding-bottom: 2px;
+  }
+
+  p { text-align: justify; margin-bottom: 4px; }
+
+  .modules-list {
+    margin: 2px 0 4px 0;
+    padding: 0;
+    list-style: none;
+    font-size: 8.5pt;
+  }
+  .modules-list li {
+    margin-bottom: 2px;
+    padding-left: 2px;
+  }
+  .modules-list li strong { color: #0d7c5f; }
+
+  .tech-row { font-size: 8.5pt; margin-bottom: 1px; }
+  .tech-row strong { color: #0d7c5f; }
+
+  .keywords {
+    font-size: 8pt;
+    color: #555;
+    margin-top: 6px;
+    border-top: 1px solid #e0e0e0;
+    padding-top: 4px;
+  }
+  .keywords strong { color: #0d7c5f; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>STRESS ESCAPE</h1>
+  <div class="subtitle">An Explainable AI & Cognitive Science-Driven Stress Alleviation Ecosystem for Students</div>
+</div>
+
+<table class="meta-table">
+  <tr>
+    <td class="label">Faculty Mentor:</td>
+    <td>Dr. G. Madhupriya, Associate Professor, Dept. of CSE</td>
+  </tr>
+  <tr>
+    <td class="label">Team Members:</td>
+    <td><strong>Guru Sivanesh MK</strong> – CSE, 2nd Year &nbsp;|&nbsp; <strong>Shivani S</strong> – CSE, 2nd Year &nbsp;|&nbsp; <strong>Nisha M</strong> – CSE, 2nd Year</td>
+  </tr>
+  <tr>
+    <td class="label">Domain:</td>
+    <td>Student Mental Health, Affective Computing & Educational Well-Being</td>
+  </tr>
+</table>
+
+<div class="section-title">1. Abstract</div>
+<p>
+Academic demands, deadlines, performance pressure, and social isolation are major contributors to burnout and anxiety among students. Traditional mental health apps often fail because they feel clinical, provide generic counseling monologues, or act purely as passive task managers without addressing autonomic nervous system dysregulation.
+</p>
+<p>
+<strong>Stress Escape</strong> is a student-centric digital ecosystem designed to detect, de-escalate, and resolve acute academic stress in real time. Built at the intersection of Affective Computing and Polyvagal Cognitive Science, the platform features <strong>Sprouty (EmoAI)</strong>—an emotionally attuned AI confidant powered by high-speed LLMs with an <strong>Explainable AI (XAI)</strong> engine. Unlike conventional chatbots, Sprouty delivers concise, actionable responses tailored to student contexts (deadline paralysis, family expectations, social exclusion) while providing transparent cognitive science rationales for every intervention. The platform integrates tactile audio-synthesized mini-games, somatic micro-interventions (Physiological Sigh, Box Breathing), binaural ambient soundscapes with Spotify synchronization, 50 interactive academic pressure simulations, and collaborative Peer Pods—combining real-time emotional regulation with pragmatic task triage to help students break out of freeze states and build sustainable academic flow.
+</p>
+
+<div class="section-title">2. Key Modules & Technical Innovations</div>
+<ul class="modules-list">
+  <li><strong>🤖 Sprouty AI Confidant (XAI):</strong> Tailored prompt schemas with high-throughput inference delivering empathetic, bite-sized guidance (&lt;50 words) within 1.2s. Transparent XAI panel reveals neural mechanisms. Multi-tier offline fallback architecture.</li>
+  <li><strong>🎮 Tactile Mini-Games:</strong> Web Audio API harmonic synthesizers powering games (Zen Pebble Balance, Breathing Bloom, Kindness Cards) to redirect attention and disrupt rumination loops without dopamine addiction.</li>
+  <li><strong>🧘 Reset Room & Somatic Suite:</strong> Guided vagus-nerve downregulation—physiological sighs, 4-7-8 breathing, progressive muscle relaxation—grounded in Polyvagal Theory.</li>
+  <li><strong>🎧 Adaptive Soundscapes:</strong> Ambient noise, binaural beats, and curated playlists with automated routing to Spotify Desktop or Web.</li>
+  <li><strong>📋 Task Triage & Pressure Prep:</strong> Rule-of-1 micro-sprint system converting task piles into 15-minute blocks. 50 interactive branching simulations for cognitive reappraisal.</li>
+  <li><strong>👥 Peer Pods & Gratitude Jar:</strong> Low-vulnerability accountability pods and positive neuro-reinforcement logs for dopaminergic habit consolidation.</li>
+</ul>
+
+<div class="section-title">3. Technology Stack</div>
+<div class="tech-row"><strong>Frontend:</strong> React 19, TypeScript, Vite, TailwindCSS, Framer Motion, Radix UI, Lucide Icons, Web Audio API</div>
+<div class="tech-row"><strong>Backend:</strong> Node.js, Express.js, TypeScript, Drizzle ORM, PostgreSQL</div>
+<div class="tech-row"><strong>AI & Inference:</strong> Groq Cloud SDK (openai/gpt-oss-20b), Structured JSON Schemata, RESTful XAI Pipeline</div>
+<div class="tech-row"><strong>Auth & Integration:</strong> Clerk Authentication Engine, Spotify Web Playback & Desktop URI Schemes</div>
+
+<div class="section-title">4. Societal Impact & Conclusion</div>
+<p>
+Stress Escape bridges the critical gap between passive productivity apps and formal psychotherapy. By delivering zero-stigma, immediate, and scientifically grounded support right into a student's daily workflow, it fosters resilience, mitigates dropout risks caused by burnout, and sets a new benchmark for ethical, explainable AI in education. Every AI recommendation is paired with its cognitive-scientific rationale, making the system fully transparent, trustworthy, and auditable.
+</p>
+
+<div class="keywords">
+  <strong>Keywords:</strong> Explainable AI (XAI), Affective Computing, Student Stress De-escalation, Polyvagal Theory, Somatic Regulation, Cognitive Triage, Gamified Wellness, Large Language Models.
+</div>
+
+</body>
+</html>
